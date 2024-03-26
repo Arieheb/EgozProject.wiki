@@ -289,13 +289,13 @@ post conditions: the link to the payment site was changed
 post-conditions: changed a users status
 
 # Requirments:
-### Non-Functional:
+### Functional:
 
 1. Every action will be at most five clicks after successful login
 2. The application will save user information for re-entry purposes. 
 3. The system will have the official organization colors
 
-### Functional:
+### Non-Functional:
 
 1. The system will support 2 user types: Users and Admin
 2. The system will support both android and IOS systems
